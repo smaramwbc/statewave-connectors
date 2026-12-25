@@ -55,7 +55,7 @@
     "@statewavedev/connectors-core": "workspace:^"
   },
   "devDependencies": {
-    "typescript": "^6.0.3",
+    "typescript": "^7.1.2",
     "vitest": "^5.0.5",
     "@types/node": "^24.19.2"
   }
